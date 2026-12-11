@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+    
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Convert Mone branch</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+   
+    <main>
+
+        <img src="./Assets/imagem dinheiro em mãos.jpg" alt="Imagem de dinheiro em mãos" id="imagem1">
+
+        <label>
+             <p>De:</p>   
+             <select>
+                <option>R$ REAL Brasileiro</option>
+             </select>
+        </label>
+
+        <label>
+             <p>Para:</p>
+             <select id="currency-select">
+                <option>US$ DÓLAR Americano</option>
+                <option>€ EURO</option>
+                <option>₿ BITCOIN</option>
+             </select>
+        </label>
+
+        <label>
+             <p>Valor</p>   
+             <input class="input-currency" placeholder="Digite o valor" type="number">
+        </label>
+
+        <button id="b1">Converter</button>
+
+        <section>
+
+              <div id="div2">
+                  <img src="./Assets/icone EUA.png" alt="Moeda Convertida" id="imagem2">
+                  <p class="P-convertida">DÓLAR</p>
+                  <p class="P-convertida-valor">$ 0,00</p>
+              </div>
+
+              <img src="./Assets/arow nova.png" alt="Seta de conversão"  id="imagem3">
+
+              <div id="div1">
+                  <img src="./Assets/icone brasil.png" alt="Moeda a converter" id="imagem4">
+                  <p class="P-Aconverter" id="P-Aconverter">REAL</p>
+                  <p class="P-Aconverter-valor">R$ 0,00</p>
+              </div>
+             
+        </section>
+
+    </main>
+
+    <script src="./JavaScript.js"></script>
+
+</body>
+
+</html>

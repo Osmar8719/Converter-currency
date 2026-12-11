@@ -1,0 +1,89 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: #cea81f;
+}
+
+
+#imagem1 {
+    width: 300px;
+    display: block;
+    margin: 1px auto 35px;
+}
+
+
+main {
+    width: 375px;
+    border-radius: 20px;
+    border: 1px solid #000000;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    padding: 34px 23px 24px;
+    background: #ffffff;
+}
+
+button {
+    float: right;
+    background-color: #3acd26;
+    cursor: pointer;
+    border-radius: 3px;
+}
+
+section {
+    margin-top: 20px;
+}
+
+#div2 {
+    position: relative;
+    top: 10px;
+}
+
+#imagem2 {
+    width: 100px;
+    margin-left: 150px;
+    margin-top: 50px;
+}
+
+.P-convertida,
+.P-convertida-valor {
+    position: relative;
+    bottom: 70px;
+    text-align: right;
+}
+
+#imagem3 {
+    width: 100px;
+    position: relative;
+    left: 100px;
+}
+
+#div1 {
+    position: relative;
+    bottom: 75px;
+}
+
+#imagem4 {
+    width: 100px;
+}
+
+.P-Aconverter,
+.P-Aconverter-valor {
+    position: relative;
+    left: 20px;
+    bottom: 10px;
+}
+
+#P-Aconverter {
+    position: relative;
+    left: 25px;
+    bottom: 10px;
+}
